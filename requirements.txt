@@ -1,0 +1,14 @@
+streamlit
+fastapi
+uvicorn
+scikit-learn
+xgboost
+lightgbm
+torch
+optuna
+shap
+lime
+mlflow
+zenml
+evidently
+ydata-profiling
